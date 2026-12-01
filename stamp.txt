@@ -1,1 +1,1 @@
-Last canary push: 2026-11-30T22:29:48Z
+Last canary push: 2026-12-01T16:00:04Z
